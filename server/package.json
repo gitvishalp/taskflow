@@ -1,0 +1,28 @@
+{
+  "name": "@taskflow/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node src/initEnv.js && node src/setup.js",
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.0.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.15.0",
+    "pino": "^10.0.0",
+    "pino-http": "^11.0.0",
+    "socket.io": "^4.8.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": { "socket.io-client": "^4.8.0" }
+}

@@ -1,0 +1,22 @@
+// Imported one by one: the package's main entry makes every build read well over a thousand icon files.
+export { default as Bell } from 'lucide-react/icons/bell';
+export { default as CalendarClock } from 'lucide-react/icons/calendar-clock';
+export { default as ChartNoAxesColumn } from 'lucide-react/icons/chart-no-axes-column';
+export { default as CircleAlert } from 'lucide-react/icons/circle-alert';
+export { default as CircleCheck } from 'lucide-react/icons/circle-check';
+export { default as Columns3 } from 'lucide-react/icons/columns-3';
+export { default as KeyRound } from 'lucide-react/icons/key-round';
+export { default as LayoutDashboard } from 'lucide-react/icons/layout-dashboard';
+export { default as List } from 'lucide-react/icons/list';
+export { default as ListTodo } from 'lucide-react/icons/list-todo';
+export { default as LogOut } from 'lucide-react/icons/log-out';
+export { default as MessageSquare } from 'lucide-react/icons/message-square';
+export { default as Pencil } from 'lucide-react/icons/pencil';
+export { default as Plus } from 'lucide-react/icons/plus';
+export { default as Search } from 'lucide-react/icons/search';
+export { default as Send } from 'lucide-react/icons/send';
+export { default as Trash2 } from 'lucide-react/icons/trash-2';
+export { default as TriangleAlert } from 'lucide-react/icons/triangle-alert';
+export { default as UserPlus } from 'lucide-react/icons/user-plus';
+export { default as Users } from 'lucide-react/icons/users';
+export { default as X } from 'lucide-react/icons/x';
